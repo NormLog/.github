@@ -1,12 +1,11 @@
 # NormLog — Automated Normative Reasoning
 
-NormLog develops methods and open-source software for automated normative
-reasoning. We apply techniques from automated theorem proving to the analysis
+Methods and open-source software for automated normative
+reasoning. Techniques from automated theorem proving are applied to the analysis
 of normative systems, with a particular focus on input/output logic (I/O logic).
 
 ## Reasoners for input/output logic
 
-Which obligations follow from a set of conditional norms in a given situation?
 I/O logic is an approach to deontic logic in which the description of the
 situation serves as *input* and the resulting obligations form the *output*.
 
