@@ -9,7 +9,7 @@ of normative systems, with a particular focus on input/output logic (I/O logic).
 I/O logic is an approach to deontic logic in which the description of the
 situation serves as *input* and the resulting obligations form the *output*.
 
-All four systems support the standard propositional I/O operations
+All systems support the standard propositional I/O operations
 out<sub>1</sub>–out<sub>4</sub> and their throughput variants, as well as
 credulous and skeptical reasoning under constraints.
 
