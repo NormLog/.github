@@ -1,4 +1,4 @@
-# Automated Normative Reasoning
+# Normative Logic and Reasoning
 
 Methods and open-source software for automated normative
 reasoning. Techniques from automated theorem proving are applied to the analysis
