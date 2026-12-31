@@ -17,6 +17,7 @@ credulous and skeptical reasoning under constraints.
 | [I/O Logic Workbench](https://github.com/NormLog/iol-workbench) | Goal-directed decision procedures | Yes | [Explore examples in the browser](https://www.alexandersteen.de/iol/) and compare how the choice of output operation affects the obligations. |
 | [RIO](https://github.com/NormLog/rio) | Reduction to SAT | Yes | Check conjectures or compute finite output bases from TPTP problems. |
 | [IsaIOL](https://github.com/NormLog/IsaIOL) | SAT-based decision procedures verified in Isabelle/HOL | Yes | Inspect the correctness proofs or run the generated Standard ML code. |
+| [IOtta](https://github.com/NormLog/iotta) | Split-clause resolution | No | Check conjectures and obtain refutations in TSTP format. |
 
 ## Other projects on I/O logic automation
 
